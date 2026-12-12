@@ -34,5 +34,5 @@ description: Remove AI-generated code slop from the current branch by auditing `
 
 ## Output
 
-After cleanup, report a 1-3 sentence summary of what changed.
+After edits, run affected checks and report changes, results and verification gaps.
 If no slop is found, state that explicitly in 1 sentence.

@@ -19,4 +19,4 @@ This includes:
 
 Preserve meaningful documentation (non-obvious rationale, constraints, API behavior, caveats).
 
-Report at the end with only a 1-3 sentence summary of what you changed
+After edits, run affected checks and report changes, results and verification gaps.

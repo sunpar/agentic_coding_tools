@@ -24,4 +24,4 @@ Check the diff against main and remove all AI-generated slop introduced in this 
 
 ## Output
 
-After cleanup, report with a 1-3 sentence summary of what was changed.
+After edits, run affected checks and report changes, results and verification gaps.
